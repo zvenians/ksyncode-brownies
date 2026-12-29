@@ -1,0 +1,23 @@
+<!doctype html><html lang=id><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>ksyncode | Brownies & Cakes Balikpapan</title><meta name=description content="Pilih brownies, pesan cake ulang tahun, atau racik box hadiah di demo toko ksyncode Balikpapan."><link rel=stylesheet href=style.css>
+<svg width="0" height="0" style="position:absolute" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="bag" viewBox="0 0 24 24"><path d="M4 7h16l1 14H3zM8 10V6a4 4 0 0 1 8 0v4"/></symbol>
+<symbol id="heart" viewBox="0 0 24 24"><path d="M12 21 3 12C-3 4 7-1 12 6 17-1 27 4 21 12Z"/></symbol>
+<symbol id="find" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></symbol>
+<symbol id="gift" viewBox="0 0 24 24"><path d="M2 8h20v5H2zM4 13v8h16v-8M12 21V8C2 8 6-4 12 8c6-12 10 0 0 0"/></symbol>
+</defs></svg>
+<header><button class=mobile aria-label=Navigasi onclick="nav()"><svg><path d="M2 7h20M2 16h20"/></svg></button><a class=brand href="#">ksyncode</a><nav><a href="#menu">Menu</a><button onclick="box()">Racik Box</button><button onclick="historyView()">Pesananku</button><a href="#faq">FAQ</a></nav><aside><button aria-label=Cari onclick="openSearch()"><svg><use href="#find"/></svg></button><button aria-label=Favorit onclick="favorites()"><svg><use href="#heart"/></svg></button><button class=primary aria-label="Buka keranjang" onclick="cartView()"><svg><use href="#bag"/></svg><span>Keranjang</span> <b id=count>0</b></button></aside></header>
+<main><section class=hero><article><div><h1>Brownies<br>& Cakes<svg viewBox="0 0 100 70"><path d="M8 41 25 5M31 51 69 18M43 65 93 54"/></svg></h1>
+<p>Buat ulang tahun, kirim ke teman, atau dimakan sendiri sambil nonton.</p><div class=actions><a class=primary href="#menu">Lihat menu</a><button class=outline onclick="box()"><svg><use href="#gift"/></svg>Racik box</button></div></div></article>
+<div class=photo><button id=feature onclick="featured()" aria-label="Buka produk unggulan"><img id=mainpic src=hero.webp alt="Brownies cokelat bertumpuk" fetchpriority=high></button>
+<svg class=stamp viewBox="0 0 130 130" aria-hidden=true><circle cx="65" cy="65" r="61" fill="#b71e22" stroke="#fff6e6" stroke-width="4"/><defs><path id=ring d="M65 65m-44 0a44 44 0 1 1 88 0a44 44 0 1 1 -88 0"/></defs><text fill="#fff6e6" font-size="13" font-weight="900" letter-spacing="1.7"><textPath href="#ring" textLength="273">BAKED IN BALIKPAPAN ✦ KSYNCODE ✦ </textPath></text><g fill="#fff6e6"><ellipse cx="54" cy="55" rx="4" ry="10"/><ellipse cx="76" cy="55" rx="4" ry="10"/></g><path d="M40 72Q65 109 90 72" stroke="#fff6e6" stroke-width="5" stroke-linecap="round" fill="none"/></svg>
+<div class=slider><button onclick="slide(-1)" aria-label=Sebelumnya>‹</button><button onclick="featured()" id=caption aria-live=polite>Classic Fudge</button><button onclick="slide(1)" aria-label=Berikutnya>›</button></div></div></section>
+<section id=menu><div class=row><h2>Menu hari ini</h2><div id=filters></div></div><div id=products></div></section>
+<section class=mix><img src=extra0.webp alt="Box isi empat brownies"><article><div><h2>Satu box,<br>dua rasa.</h2><p>Tim cokelat pekat atau karamel asin? Atur sendiri berapa potong tiap rasa. Kartu ucapan gratis.</p><button class=primary onclick="box()">Mulai racik</button></div></article></section>
+<section id=faq><h2>Sering ditanya</h2><div>
+<details><summary>Kapan kuenya bisa diambil?</summary>Brownies dan cake potong bisa dipesan untuk besok. Untuk cake utuh, pesan minimal dua hari sebelumnya. Pilih jam saat checkout dalam WITA.</details>
+<details><summary>Bisa kirim ke mana saja?</summary>Demo ini melayani enam kecamatan di Balikpapan dengan ongkir Rp15.000 sampai Rp30.000. Kamu juga bisa ambil gratis di dapur Balikpapan Kota.</details>
+<details><summary>Mau kirim hadiah, gimana caranya?</summary>Tulis ucapan di halaman produk atau saat meracik box. Pilih antar dan masukkan nama serta alamat penerima di checkout.</details>
+<details><summary>Ada bahan pemicu alergi?</summary>Semua menu contoh mengandung gandum, telur, dan susu. Dapur juga mengolah kacang dan kedelai. Tanyakan komposisi ke toko sebelum membeli jika ada alergi.</details>
+<details><summary>Bisa pesan lagi atau batal?</summary>Buka Pesananku untuk mengulang pesanan atau membatalkan simulasi. Riwayat hanya tersimpan di browser ini.</details></div></section></main>
+<footer><a class=brand href="#">ksyncode</a> Demo portofolio · Produk, harga, dan pengiriman hanya simulasi.</footer>
+<dialog aria-labelledby=title><div class=row><h3 id=title></h3><button class=close aria-label=Tutup onclick="dlg.close()">×</button></div><div id=body></div></dialog><script src=app.js></script></html>
